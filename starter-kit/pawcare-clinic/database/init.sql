@@ -20,6 +20,17 @@ CREATE TABLE stays (
   completed_date DATE NULL
 );
 
+CREATE TABLE reschedule_logs (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  stay_id BIGINT NOT NULL,
+  old_date DATE NOT NULL,
+  new_date DATE NOT NULL,
+  days_before INT NOT NULL,
+  fee INT NOT NULL,
+  created_at DATE NOT NULL,
+  CONSTRAINT fk_reschedule_stay FOREIGN KEY (stay_id) REFERENCES stays(id)
+);
+
 -- Default system date (PAWCARE_TODAY): 2026-12-20
 INSERT INTO stays (id, pet_name, owner_name, kennel_type, check_in_date, nights, total_price, status, reschedule_count, total_fee, discount, final_amount, completed_date) VALUES
   ( 1, 'Milo',  'Nguyen Minh Anh',  'SMALL', '2026-12-25', 2,  400000, 'BOOKED',    0,     0,     0,       0, NULL),

@@ -1,11 +1,11 @@
 # PHIẾU NỘP BÀI – HACKATHON 01
 
 - **Mã đề:** 01
-- **Họ và tên:**
-- **Lớp:**
-- **Link repository GitHub:**
-- **Hệ điều hành:** (Windows / macOS)
-- **Phiên bản Java, Node.js:**
+- **Họ và tên:** Đỗ Hôngf Kỳ
+- **Lớp:** HN-KS24-CNTT3
+- **Link repository GitHub:** https://github.com/hongky06/HN-KS24-CNTT3_AIDD_Hackathon01
+- **Hệ điều hành:** macOS
+- **Phiên bản Java, Node.js:** Java 17, Node.js 26.14.0
 
 ---
 

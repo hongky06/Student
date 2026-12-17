@@ -106,5 +106,22 @@ Ngày báo cáo thiếu/sai trả 400.
 Dán kết quả `git log --oneline`, `git diff --stat <commit đầu> HEAD`, `git status` và `npm run build` (trong `frontend/`). Ghi 1–2 câu nhận xét: có tệp nào bị sửa ngoài phạm vi không.
 
 ```text
-(Dán kết quả tại đây)
+git log --oneline
+7065b12 Implement PawCare business features and evidence
+d0837e4 Initial starter kit
+
+git diff --stat d0837e4 HEAD
+16 files changed, 596 insertions(+), 20 deletions(-)
+
+git status
+On branch main
+nothing to commit, working tree clean
+
+npm run build
+vite v5.4.21 building for production...
+32 modules transformed.
+✓ built in 340ms
+
+Backend: JAVA_HOME pointing to Java 17, ./gradlew compileJava
+BUILD SUCCESSFUL
 ```
